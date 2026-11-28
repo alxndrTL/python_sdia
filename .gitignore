@@ -82,3 +82,8 @@ Labs_DL/test
 Labs_Dl/train
 Labs_DL/valid
 *.zip
+*.JPG
+*.jpg
+*.png
+*_MACOSX
+*.pdf
