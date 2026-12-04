@@ -1,0 +1,13 @@
+# Extra requirements for the bonus of TP2.2 (install requirements.txt first).
+# D1: MinAtar Breakout (small "Atari-like" games, runs on CPU)
+minatar
+
+# D2: Octax (CHIP-8 games in JAX). Training needs a GPU; on a CPU the notebook loads a
+# pretrained agent. The notebook installs these packages itself if they are missing
+# (jax==0.10.0 on CPU, jax[cuda12]==0.10.0 with an NVIDIA GPU). Octax needs JAX 0.10.0
+# (not the version preinstalled on Colab). To install them by hand, uncomment:
+# jax[cuda12]==0.10.0   # or jax==0.10.0 without GPU
+# octax
+# opencv-python-headless
+# rejax==0.1.2
+# gymnax~=0.0.9
