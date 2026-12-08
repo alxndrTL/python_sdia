@@ -1,0 +1,1 @@
+Codebase pour le projet de génération de noms de communes françaises
