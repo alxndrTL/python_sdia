@@ -1,1 +1,10 @@
 Codebase pour le projet de génération de noms de communes françaises
+
+Pour la présentation (5-7 slides) :
+
+le problème, la data
+approche
+configuration
+expériences ? 
+résultats
+future work
