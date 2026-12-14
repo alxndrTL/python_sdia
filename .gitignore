@@ -83,8 +83,12 @@ Desktop.ini
 
 *.so
 *.html
+*.pt
 
 Labs_DL/
 Labs_Vision/
+data/
+pretrained/
+roms/
 
 train_images_alex/
